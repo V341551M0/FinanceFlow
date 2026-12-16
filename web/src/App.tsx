@@ -16,7 +16,9 @@ import InvestmentsPage from '@/pages/InvestmentsPage';
 import MarketPage from '@/pages/MarketPage';
 import ReportsPage from '@/pages/ReportsPage';
 import NotificationsPage from '@/pages/NotificationsPage';
-
+import SpacesPage from '@/pages/SpacesPage';
+import LedgerPage from '@/pages/LedgerPage';
+import SimulatorsPage from '@/pages/SimulatorsPage';
 
 export default function App() {
   const apply = useThemeStore((s) => s.apply);
@@ -31,17 +33,20 @@ export default function App() {
 
       <Route element={<ProtectedRoute />}>
         <Route element={<AppLayout />}>
-            <Route path="/market" element={<MarketPage />} />
-            <Route path="/investments" element={<InvestmentsPage />} />
-            <Route path="/transactions" element={<TransactionsPage />} />
-            <Route path="/import" element={<ImportPage />} />
-            <Route path="/dashboard" element={<DashboardPage />} />
-            <Route path="/accounts" element={<AccountsPage />} />
-            <Route path="/credit-cards" element={<CreditCardsPage />} />
-            <Route path="/budgets" element={<BudgetsPage />} />
-            <Route path="/goals" element={<GoalsPage />} />
-            <Route path="/reports" element={<ReportsPage />} />
-            <Route path="/notifications" element={<NotificationsPage />} />
+          <Route path="/dashboard" element={<DashboardPage />} />
+          <Route path="/spaces" element={<SpacesPage />} />
+          <Route path="/ledger" element={<LedgerPage />} />
+          <Route path="/simulators" element={<SimulatorsPage />} />
+          <Route path="/accounts" element={<AccountsPage />} />
+          <Route path="/transactions" element={<TransactionsPage />} />
+          <Route path="/import" element={<ImportPage />} />
+          <Route path="/credit-cards" element={<CreditCardsPage />} />
+          <Route path="/budgets" element={<BudgetsPage />} />
+          <Route path="/goals" element={<GoalsPage />} />
+          <Route path="/investments" element={<InvestmentsPage />} />
+          <Route path="/market" element={<MarketPage />} />
+          <Route path="/reports" element={<ReportsPage />} />
+          <Route path="/notifications" element={<NotificationsPage />} />
         </Route>
       </Route>
 
