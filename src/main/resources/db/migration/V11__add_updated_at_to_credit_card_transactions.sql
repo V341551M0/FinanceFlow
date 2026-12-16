@@ -1,0 +1,2 @@
+ALTER TABLE credit_card_transactions
+    ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW();
