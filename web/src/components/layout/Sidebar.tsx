@@ -1,29 +1,37 @@
 import { NavLink } from 'react-router-dom';
-import { Upload } from 'lucide-react';
-import { BarChart3 } from 'lucide-react';
 import {
-  LayoutDashboard, Wallet, Receipt, Target,
-  TrendingUp, PieChart, Settings, CreditCard, Bell,
+  LayoutDashboard,
+  Wallet,
+  Receipt,
+  Target,
+  TrendingUp,
+  PieChart,
+  Settings,
+  CreditCard,
+  Bell,
+  Upload,
+  BarChart3,
+  Layers,
+  BookOpen,
+  Calculator,
 } from 'lucide-react';
 
-
 const items = [
-  { to: '/notifications', icon: Bell, label: 'Notificações' },
-  { to: '/reports', icon: PieChart, label: 'Relatórios' },
-  { to: '/market', icon: BarChart3, label: 'Mercado' },
-  { to: '/investments', icon: TrendingUp, label: 'Investimentos' },
+  { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
+  { to: '/spaces', icon: Layers, label: 'Espaços' },
+  { to: '/ledger', icon: BookOpen, label: 'Livro-Razão' },
+  { to: '/simulators', icon: Calculator, label: 'Simuladores' },
+  { to: '/accounts', icon: Wallet, label: 'Contas' },
+  { to: '/transactions', icon: Receipt, label: 'Transações' },
+  { to: '/import', icon: Upload, label: 'Importar' },
   { to: '/credit-cards', icon: CreditCard, label: 'Cartões' },
   { to: '/budgets', icon: Target, label: 'Orçamentos' },
   { to: '/goals', icon: TrendingUp, label: 'Metas' },
-  { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
-  { to: '/accounts', icon: Wallet, label: 'Contas' },
-  { to: '/transactions', icon: Receipt, label: 'Transações' },
-  { to: '/credit-cards', icon: CreditCard, label: 'Cartões' },
-  { to: '/budgets', icon: Target, label: 'Orçamentos' },
   { to: '/investments', icon: TrendingUp, label: 'Investimentos' },
+  { to: '/market', icon: BarChart3, label: 'Mercado' },
   { to: '/reports', icon: PieChart, label: 'Relatórios' },
+  { to: '/notifications', icon: Bell, label: 'Notificações' },
   { to: '/settings', icon: Settings, label: 'Configurações' },
-  { to: '/import', icon: Upload, label: 'Importar' }
 ];
 
 export function Sidebar() {
